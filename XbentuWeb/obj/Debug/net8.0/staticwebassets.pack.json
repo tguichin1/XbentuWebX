@@ -1,0 +1,1181 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\XbentuWeb.bundle.scp.css",
+      "PackagePath": "staticwebassets\\XbentuWeb.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\README.md",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\README.md"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\alert.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\alert.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\alert.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\alert.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\alert.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\alert.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\base-component.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\base-component.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\base-component.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\base-component.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\base-component.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\base-component.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\button.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\button.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\button.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\button.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\button.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\button.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\carousel.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\carousel.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\carousel.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\carousel.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\carousel.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\carousel.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\collapse.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\collapse.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\collapse.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\collapse.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\collapse.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\collapse.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\data.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\data.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\data.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\data.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\data.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\data.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\event-handler.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\event-handler.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\event-handler.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\event-handler.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\event-handler.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\event-handler.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\manipulator.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\manipulator.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\manipulator.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\manipulator.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\manipulator.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\manipulator.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\selector-engine.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\selector-engine.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\selector-engine.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\selector-engine.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dom\\selector-engine.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dom\\selector-engine.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dropdown.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dropdown.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dropdown.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dropdown.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\dropdown.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\dropdown.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\modal.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\modal.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\modal.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\modal.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\modal.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\modal.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\offcanvas.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\offcanvas.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\offcanvas.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\offcanvas.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\offcanvas.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\offcanvas.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\popover.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\popover.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\popover.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\popover.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\popover.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\popover.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\scrollspy.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\scrollspy.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\scrollspy.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\scrollspy.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\scrollspy.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\scrollspy.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\tab.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\tab.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\tab.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\tab.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\tab.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\tab.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\toast.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\toast.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\toast.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\toast.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\toast.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\toast.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\tooltip.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\tooltip.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\tooltip.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\tooltip.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\tooltip.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\tooltip.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\backdrop.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\backdrop.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\backdrop.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\backdrop.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\backdrop.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\backdrop.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\component-functions.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\component-functions.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\component-functions.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\component-functions.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\component-functions.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\component-functions.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\config.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\config.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\config.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\config.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\config.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\config.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\focustrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\focustrap.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\focustrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\focustrap.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\focustrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\focustrap.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\index.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\index.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\index.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\index.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\index.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\index.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\sanitizer.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\sanitizer.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\sanitizer.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\sanitizer.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\sanitizer.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\sanitizer.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\scrollbar.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\scrollbar.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\scrollbar.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\scrollbar.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\scrollbar.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\scrollbar.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\swipe.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\swipe.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\swipe.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\swipe.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\swipe.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\swipe.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\template-factory.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\template-factory.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\template-factory.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\template-factory.js.map"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\dist\\util\\template-factory.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\dist\\util\\template-factory.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\index.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\index.esm.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\index.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\index.esm.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\index.umd.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\index.umd.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\index.umd.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\index.umd.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\alert.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\alert.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\alert.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\alert.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\base-component.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\base-component.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\base-component.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\base-component.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\button.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\button.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\button.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\button.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\carousel.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\carousel.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\carousel.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\carousel.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\collapse.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\collapse.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\collapse.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\collapse.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\dom\\data.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\dom\\data.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\dom\\data.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\dom\\data.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\dom\\event-handler.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\dom\\event-handler.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\dom\\event-handler.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\dom\\event-handler.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\dom\\manipulator.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\dom\\manipulator.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\dom\\manipulator.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\dom\\manipulator.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\dom\\selector-engine.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\dom\\selector-engine.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\dom\\selector-engine.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\dom\\selector-engine.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\dropdown.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\dropdown.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\dropdown.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\dropdown.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\modal.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\modal.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\modal.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\modal.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\offcanvas.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\offcanvas.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\offcanvas.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\offcanvas.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\popover.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\popover.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\popover.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\popover.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\scrollspy.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\scrollspy.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\scrollspy.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\scrollspy.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\tab.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\tab.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\tab.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\tab.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\toast.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\toast.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\toast.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\toast.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\tooltip.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\tooltip.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\tooltip.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\tooltip.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\backdrop.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\backdrop.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\backdrop.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\backdrop.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\component-functions.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\component-functions.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\component-functions.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\component-functions.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\config.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\config.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\config.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\config.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\focustrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\focustrap.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\focustrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\focustrap.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\index.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\index.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\index.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\index.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\sanitizer.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\sanitizer.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\sanitizer.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\sanitizer.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\scrollbar.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\scrollbar.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\scrollbar.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\scrollbar.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\swipe.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\swipe.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\swipe.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\swipe.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\template-factory.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\template-factory.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\src\\util\\template-factory.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\src\\util\\template-factory.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\package.json",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\package.json"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_accordion.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_accordion.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_alert.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_alert.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_badge.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_badge.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_breadcrumb.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_breadcrumb.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_button-group.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_button-group.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_buttons.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_card.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_card.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_carousel.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_carousel.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_close.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_close.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_containers.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_containers.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_dropdown.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_forms.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_functions.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_functions.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_grid.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_grid.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_helpers.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_helpers.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_images.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_images.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_list-group.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_list-group.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_maps.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_maps.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_mixins.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_mixins.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_modal.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_modal.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_nav.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_nav.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_navbar.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_navbar.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_offcanvas.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_offcanvas.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_pagination.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_placeholders.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_placeholders.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_popover.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_popover.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_progress.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_progress.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_reboot.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_reboot.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_root.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_root.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_spinners.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_spinners.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_tables.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_tables.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_toasts.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_toasts.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_tooltip.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_tooltip.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_transitions.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_transitions.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_type.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_type.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_utilities.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_variables-dark.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_variables-dark.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\_variables.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\_variables.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\bootstrap-grid.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\bootstrap-grid.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\bootstrap-reboot.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\bootstrap-reboot.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\bootstrap-utilities.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\bootstrap-utilities.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\bootstrap.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\bootstrap.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\forms\\_floating-labels.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\forms\\_floating-labels.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\forms\\_form-check.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\forms\\_form-check.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\forms\\_form-control.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\forms\\_form-control.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\forms\\_form-range.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\forms\\_form-range.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\forms\\_form-select.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\forms\\_form-select.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\forms\\_form-text.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\forms\\_form-text.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\forms\\_input-group.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\forms\\_input-group.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\forms\\_labels.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\forms\\_labels.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\forms\\_validation.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\forms\\_validation.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_clearfix.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_clearfix.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_color-bg.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_color-bg.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_colored-links.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_colored-links.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_focus-ring.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_focus-ring.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_icon-link.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_icon-link.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_position.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_position.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_ratio.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_ratio.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_stacks.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_stacks.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_stretched-link.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_stretched-link.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_text-truncation.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_text-truncation.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_visually-hidden.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_visually-hidden.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\helpers\\_vr.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\helpers\\_vr.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_alert.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_alert.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_backdrop.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_backdrop.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_banner.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_banner.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_border-radius.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_border-radius.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_box-shadow.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_box-shadow.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_breakpoints.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_breakpoints.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_buttons.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_caret.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_caret.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_clearfix.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_clearfix.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_color-mode.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_color-mode.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_color-scheme.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_color-scheme.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_container.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_container.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_deprecate.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_deprecate.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_forms.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_gradients.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_gradients.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_grid.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_grid.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_image.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_image.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_list-group.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_list-group.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_lists.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_lists.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_pagination.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_reset-text.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_reset-text.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_resize.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_resize.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_table-variants.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_table-variants.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_text-truncate.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_text-truncate.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_transition.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_transition.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_utilities.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\mixins\\_visually-hidden.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\mixins\\_visually-hidden.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\utilities\\_api.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\utilities\\_api.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\bootstrap\\dist\\scss\\vendor\\_rfs.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\scss\\vendor\\_rfs.scss"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Projects\\XbentuWebFinal\\XbentuWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.XbentuWeb.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.XbentuWeb.props",
+      "PackagePath": "build\\XbentuWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.XbentuWeb.props",
+      "PackagePath": "buildMultiTargeting\\XbentuWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.XbentuWeb.props",
+      "PackagePath": "buildTransitive\\XbentuWeb.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
